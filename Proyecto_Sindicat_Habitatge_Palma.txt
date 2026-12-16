@@ -1,0 +1,145 @@
+«««««««««««««««««««««««««««««««««««««««««««««««««««««««««»»»»»»»»»»»»»»»»»»»»»»
+
+PROYECTO WEB — SINDICAT D’HABITATGE DE PALMA
+
+1. OBJETIVO DEL PROYECTO
+
+Crear desde cero una página web para el Sindicat d’Habitatge de Palma.
+
+La web debe: 
+- Estar disponible en catalán y castellano.
+- Incluir un selector de idioma funcional.
+- Presentar el sindicato, su actividad, noticias, recursos y vías de contacto.
+- Tener un diseño serio, sobrio y combativo, con identidad visual activista.
+- Adaptarse correctamente a ordenadores, tabletas y móviles.
+
+La idea general es desarrollar el sitio paso a paso en Visual Studio Code. ChatGPT se encarga de proponer el diseño y preparar el código; el usuario lo incorpora, lo prueba y aprende durante el proceso.
+
+2. IDENTIDAD VISUAL Y CRITERIOS DE DISEÑO
+
+IMPORTANTE: el color principal correcto es AZUL, no rojo.
+
+-   Azul corporativo: RGB (21, 157, 217) / HEX #159DD9.
+-   Colores de apoyo: negro, blanco y gris claro.
+-   Tipografía: sans serif contundente, con titulares grandes y en negrita.
+-   Estética: seria, directa, sobria, activista y de organización popular.
+-   Evitar una apariencia corporativa o institucional.
+-   Dar protagonismo a fotografías documentales reales: movilizaciones, asambleas y actividades del sindicato.
+
+No confundir la identidad del Sindicat d’Habitatge de Palma con la de otras organizaciones. El logotipo de Palma es azul (#159DD9) con letras blancas. Las imágenes que se hayan compartido de otras entidades no deben utilizarse como si fueran la imagen corporativa de este sindicato.
+
+3. ESTRUCTURA DEL PROYECTO
+
+Carpeta raíz:
+SindicatHabitatgePalma/
+
+Estructura inicial: 
+SindicatHabitatgePalma/ 
+├── index.html 
+├── css/ 
+│
+└── style.css 
+├── js/ 
+│
+└── main.js 
+└── img/
+
+Funciones de los archivos: - index.html: estructura y contenido de la
+página. - css/style.css: diseño, colores, tipografía y adaptación a
+pantallas. - js/main.js: interactividad, incluido el selector de
+idioma. - img/: logotipo y fotografías.
+
+4. ESTADO ACTUAL DEL TRABAJO
+
+-   Se creó la carpeta del proyecto y la estructura básica.
+-   Se creó index.html.
+-   Se creó css/style.css.
+-   Se creó js/main.js, que por ahora está vacío.
+-   Se comprobó que la página se abría en el navegador.
+-   Se añadió el CSS y el usuario confirmó que la web ya se veía con
+    formato.
+-   Se sustituyó el color provisional rojo por el azul corporativo.
+-   La variable CSS actual es –color-blue: #159DD9.
+-   El HTML y CSS completos se entregaron en la conversación para
+    sustituir el contenido de los archivos.
+
+La última versión de la página contiene: 1. Cabecera con nombre del
+sindicato, navegación y selector CAT | ES. 2. Portada con el mensaje
+«L’HABITATGE ÉS UN DRET. NO UN NEGOCI.» y botones. 3. Espacio
+provisional para una fotografía. 4. Franja azul con tres principios:
+organización, apoyo mutuo y lucha. 5. Sección «Qui som». 6. Sección
+«Actualitat». 7. Sección «Recursos». 8. Sección de contacto. 9. Pie de
+página.
+
+5. DECISIONES Y ELEMENTOS PENDIENTES
+
+-   El selector CAT | ES todavía es decorativo: falta programar el
+    cambio real de idioma.
+-   La página está actualmente redactada en catalán. Falta preparar las
+    versiones en catalán y castellano y conectar el selector.
+-   El logotipo que aparece en la cabecera es solo una aproximación
+    textual. Falta incorporar el archivo oficial del logotipo.
+-   La imagen de portada es un bloque provisional. Más adelante se
+    sustituirá por una fotografía adecuada.
+-   Las fotografías definitivas deberían proceder de los canales
+    oficiales del propio Sindicat d’Habitatge de Palma, especialmente su
+    Instagram, y debe comprobarse que se pueden publicar.
+-   El enlace de contacto usa actualmente «mailto:» sin dirección. Falta
+    conocer el correo real o decidir el canal de contacto.
+-   El menú incluye un enlace «Què feim» a #que-fem, pero en la última
+    versión del HTML no existe todavía una sección con id=“que-fem”. Hay
+    que crear esa sección o corregir el enlace.
+-   Los textos actuales son provisionales y deben revisarse con el
+    sindicato antes de publicar la web.
+-   Hay que comprobar el diseño en móvil y tableta, además de
+    escritorio.
+
+6. PALETA DE COLORES
+
+Azul principal: #159DD9 Negro / texto: #171717 Gris claro / fondo:
+#F5F5F5 Blanco: #FFFFFF Gris texto secundario: #666666
+
+La variable CSS principal debe mantenerse así:
+
+:root { –color-blue: #159DD9; –color-dark: #171717; –color-light:
+#F5F5F5; –color-white: #FFFFFF; –color-gray: #666666; }
+
+No volver a introducir el rojo como color corporativo o principal.
+
+7. PRÓXIMOS PASOS RECOMENDADOS
+
+Orden de trabajo propuesto:
+
+1.  Confirmar que la última versión de HTML y CSS se visualiza
+    correctamente.
+
+2.  Corregir el enlace «Què feim» y definir el contenido de esa sección.
+
+3.  Incorporar el logotipo oficial azul y las fotografías autorizadas.
+
+4.  Completar los textos definitivos en catalán.
+
+5.  Preparar la traducción al castellano.
+
+6.  Programar el selector de idioma en js/main.js.
+
+7.  Definir el correo o canal de contacto y sustituir el enlace
+    provisional.
+
+8.  Revisar accesibilidad básica, navegación, enlaces y diseño
+    adaptable.
+
+9.  Probar la web en varios tamaños de pantalla antes de publicarla.
+
+10. FORMA DE TRABAJO
+
+-   Trabajar por pasos pequeños y comprobar cada cambio en el navegador.
+-   Cuando haya que sustituir un archivo entero, indicarlo claramente.
+-   Dar instrucciones concretas para Visual Studio Code.
+-   Explicar los conceptos necesarios sin convertir cada paso en una
+    clase teórica larga.
+-   No dar por hecho que el contenido provisional está aprobado por el
+    sindicato.
+-   Mantener siempre la identidad visual azul #159DD9.
+
+FIN DEL DOCUMENTO

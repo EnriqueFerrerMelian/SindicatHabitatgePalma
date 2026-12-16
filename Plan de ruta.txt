@@ -1,0 +1,30 @@
+1. Fase 1. Terminar el diseño
+   - Revisar el CSS.
+   - Comprobar la distribución de las secciones.
+   - Adaptar la web a móviles y tablets.
+   - Incorporar el logotipo y las fotografías.
+2. Fase 2. Preparar el sistema de contenidos
+   - Configurar el CMS.
+   - Crear el panel de administración.
+   - Diseñar las plantillas de artículos.
+   - Gestionar catalán y castellano.
+   - Probar la publicación de noticias.
+3. Fase 3. Preparar la infraestructura
+   - Crear el repositorio de GitHub.
+   - Configurar el alojamiento web.
+   - Registrar o conectar el dominio.
+   - Activar HTTPS.
+   - Configurar copias de seguridad y accesos.
+4. Fase 4. Revisar antes de publicar
+   - Revisar los textos en ambos idiomas.
+   - Sustituir todos los enlaces provisionales.
+   - Confirmar el lugar y horario de la asamblea.
+   - Revisar las fotografías y sus permisos de publicación.
+   - Comprobar que no hay errores en móviles.
+   - Preparar los textos legales y la privacidad según las funcionalidades que tenga la web.
+5. Fase 5. Publicar y entregar
+   - Publicar la web.
+   - Comprobar que el dominio funciona.
+   - Entregar las credenciales al responsable.
+   - Explicarle cómo crear, editar y retirar artículos.
+   - Dejar una pequeña guía de mantenimiento.
