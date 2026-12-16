@@ -554,17 +554,74 @@ a {
 
     /* PORTADA EN MÓVILES */
 
+    .site-header {
+        padding: 12px 0;
+    }
+
+    .header-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 14px 10px;
+    }
+
+    .testLogo {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 9px;
+        min-width: 0;
+    }
+
+    .testLogo img {
+        width: 96px;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .logo {
+        font-size: 14px;
+        line-height: 0.98;
+        letter-spacing: -0.6px;
+    }
+
+    .header-actions {
+        grid-column: 2;
+        grid-row: 1;
+        margin-left: 0;
+        justify-self: end;
+        gap: 0;
+    }
+
+    .header-actions .btn-help {
+        display: none;
+    }
+
+    .main-nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 12px 16px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+        font-weight: 800;
+    }
+    
     .about-container,
     .resources-container {
         grid-template-columns: 1fr;
     }
 
     .hero {
-        padding: 50px 0 60px;
+        padding: 25px 0 40px;
     }
 
-    .hero-container {
-        display: block;
+    .hero-label {
+        margin-bottom: 16px;
     }
 
     .hero h1 {
@@ -581,30 +638,8 @@ a {
         height: 400px;
     }
 
-    .header-container {
-        gap: 15px;
-        flex-wrap: wrap;
-    }
-
-    .header-actions {
-        margin-left: auto;
-    }
-
     .header-actions .btn-help {
         display: none;
-    }
-
-   .main-nav {
-        order: 3;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        width: 100%;
-        gap: 15px 20px;
-    }
-
-    .main-nav a {
-        font-size: 13px;
-        font-weight: 700;
     }
 
     .image-placeholder {
